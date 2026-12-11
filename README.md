@@ -1,6 +1,10 @@
 
 # Hi, I'm Sean Eddrick Denniel D.S Archibal 👋
 
+<p align="center">
+  <img src="./profile.jpg" alt="Sean Archibal" width="180" />
+</p>
+
 ### BS Information Technology Student | Aspiring Software Developer
 
 ## 👨‍💻 About Me
@@ -45,4 +49,3 @@ New Era University
 ---
 
 *Always learning, always improving, and building my future in technology.*
-
